@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ultimate Numerology Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h2>Ultimate Numerology Calculator</h2>
+
+    <label for="system">Choose Numerology System:</label>
+    <select id="system">
+      <option value="chaldean" selected>Chaldean (Recommended)</option>
+      <option value="pythagorean">Pythagorean</option>
+    </select>
+    <p style="color:blue; margin-top:6px;">*Chaldean is considered more accurate for predicting name vibrations.*</p>
+
+    <label for="fullname" style="margin-top:12px;">Full Name:</label>
+    <input type="text" id="fullname" placeholder="Enter full name">
+
+    <label for="dob" style="margin-top:12px;">Date of Birth:</label>
+    <input type="date" id="dob">
+
+    <button id="calcBtn" type="button">Check Name Sync</button>
+
+    <section aria-live="polite" id="results" style="display:none; margin-top:1rem;">
+      <h3>Numerology Results</h3>
+
+      <p>
+        <strong>Birth Day Number (MulaAnk):</strong>
+        <span id="birthNum" aria-label="Birth Day Number"></span>
+        <button class="info-btn" aria-label="Info about birth day number"
+                data-tooltip="Birth Day Number reveals your personality and core nature.">ℹ️</button>
+      </p>
+
+      <p>
+        <strong>Zodiac Number:</strong>
+        <span id="zodiacNum" aria-label="Zodiac Number"></span>
+        <button class="info-btn" aria-label="Info about zodiac number"
+                data-tooltip="Zodiac Number comes from your birth date and aligns with your astrological sign.">ℹ️</button>
+      </p>
+
+      <p>
+        <strong>Destiny Number (BhagyaAnk):</strong>
+        <span id="destinyNum" aria-label="Destiny Number"></span>
+        <button class="info-btn" aria-label="Info about destiny number"
+                data-tooltip="Destiny Number indicates your life path and achievements.">ℹ️</button>
+      </p>
+
+      <p>
+        <strong>Name Number:</strong>
+        <span id="nameNum" aria-label="Name Number"></span>
+        <button class="info-btn" aria-label="Info about name number"
+                data-tooltip="Name Number shows how your name’s vibration matches your destiny.">ℹ️</button>
+      </p>
+
+      <p>
+        <strong>Friendly Match:</strong>
+        <span id="friendly" aria-label="Friendly match result"></span>
+      </p>
+    </section>
+  </main>
+
+  <script src="controller.js"></script>
+</body>
+</html>
